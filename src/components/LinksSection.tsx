@@ -18,7 +18,7 @@ export function LinksSection({ copy }: { copy: LinksCopy }) {
         <p className="links__description text-copy">{copy.description}</p>
         <div className="links__grid">
           {copy.items.map((item) => {
-            const isInternal = item.href.startsWith("/");
+            const isInternal = item.href.startsWith("/") || item.href.startsWith("tel:");
 
             return (
               <a

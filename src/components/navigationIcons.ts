@@ -3,9 +3,9 @@ import type { LucideIcon } from "lucide-react";
 
 export const navigationIcons: readonly LucideIcon[] = [
   House,
+  MonitorSmartphone,
   UserRound,
   FolderKanban,
-  MonitorSmartphone,
   Handshake,
   Palette,
   Wrench,

@@ -50,7 +50,7 @@ export function Hero({ copy }: { copy: HeroCopy }) {
           </div>
         </div>
       </div>
-      <a className="hero__scroll" href="#summary" aria-label={copy.scroll}>
+      <a className="hero__scroll" href="#demos" aria-label={copy.scroll}>
         <ArrowDown size={16} aria-hidden="true" />
       </a>
     </section>

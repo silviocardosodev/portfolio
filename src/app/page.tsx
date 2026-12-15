@@ -397,7 +397,7 @@ export default function Home() {
       <InvertCursor />
       <div className="top-controls" aria-label="Portfolio controls">
         <LanguageToggle locale={locale} onChange={setLocale} labels={copy.language} />
-        <QuickContactLinks />
+        <QuickContactLinks locale={locale} />
         <ThemeToggle theme={theme} onChange={setTheme} />
       </div>
       <MobileMenu
@@ -433,6 +433,42 @@ export default function Home() {
       >
         <div className="portfolio__panel portfolio__panel--hero" id="hero">
           <Hero copy={copy.hero} />
+        </div>
+        <div className="portfolio__panel portfolio__panel--demos" id="demos">
+          <Section
+            id="stories-demo"
+            eyebrow={copy.demos.eyebrow}
+            title={copy.demos.title}
+            headerExtra={
+              <div className="demos-section__intro">
+                <p className="demos-section__description">{copy.demos.description}</p>
+                <div className="demos-section__interactions">
+                  <h3 className="demos-section__label">{copy.demos.interactionsTitle}</h3>
+                  <ul className="demos-section__pills" aria-label={copy.demos.interactionsTitle}>
+                    {copy.demos.interactions.map((item) => (
+                      <li className="demos-section__pill" key={item}>
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+                <div className="demos-section__stack">
+                  <h3 className="demos-section__label">{copy.demos.stackTitle}</h3>
+                  <ul className="demos-section__pills" aria-label={copy.demos.stackTitle}>
+                    {copy.demos.stack.map((item) => (
+                      <li className="demos-section__pill" key={item}>
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            }
+          >
+            <div className="demos-section">
+              <StoriesDemo locale={locale} />
+            </div>
+          </Section>
         </div>
         <div className="portfolio__panel portfolio__panel--about" id="summary">
           <div
@@ -502,42 +538,6 @@ export default function Home() {
         </div>
         <div className="portfolio__panel portfolio__panel--projects" id="projects">
           <ProjectsSection copy={copy.projects} projects={copy.projectItems} />
-        </div>
-        <div className="portfolio__panel portfolio__panel--demos" id="demos">
-          <Section
-            id="stories-demo"
-            eyebrow={copy.demos.eyebrow}
-            title={copy.demos.title}
-            headerExtra={
-              <div className="demos-section__intro">
-                <p className="demos-section__description">{copy.demos.description}</p>
-                <div className="demos-section__interactions">
-                  <h3 className="demos-section__label">{copy.demos.interactionsTitle}</h3>
-                  <ul className="demos-section__pills" aria-label={copy.demos.interactionsTitle}>
-                    {copy.demos.interactions.map((item) => (
-                      <li className="demos-section__pill" key={item}>
-                        {item}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-                <div className="demos-section__stack">
-                  <h3 className="demos-section__label">{copy.demos.stackTitle}</h3>
-                  <ul className="demos-section__pills" aria-label={copy.demos.stackTitle}>
-                    {copy.demos.stack.map((item) => (
-                      <li className="demos-section__pill" key={item}>
-                        {item}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              </div>
-            }
-          >
-            <div className="demos-section">
-              <StoriesDemo locale={locale} />
-            </div>
-          </Section>
         </div>
         <div className="portfolio__panel portfolio__panel--collabs" id="collabs">
           <BrandsSection copy={copy.brands} />

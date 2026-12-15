@@ -6,7 +6,6 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import type { PointerEvent } from "react";
 import { Section } from "@/components/Section";
 import type { Project } from "@/data/portfolio";
-import centroVeterinarioImage from "@/assets/img/centroveterinario.webp";
 import flpsicoflowImage from "@/assets/img/flpsicoflow.webp";
 import kitchenaidCustomCheckoutMobileImage from "@/assets/img/kitchenaid-customcheckout-mobile.webp";
 import kitchenaidImage from "@/assets/img/kitchenaid.webp";
@@ -22,7 +21,6 @@ type ProjectsCopy = {
 };
 
 const projectImages = {
-  "Centro Veterinário Linda-a-Velha": centroVeterinarioImage,
   "KitchenAid Brasil": kitchenaidImage,
   "KitchenAid Brazil - Instagram Stories-like Component": kitchenaidStoriesInstagramImage,
   "KitchenAid Brazil - Componente similar aos Stories do Instagram": kitchenaidStoriesInstagramImage,

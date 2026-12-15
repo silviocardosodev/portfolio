@@ -1,16 +1,26 @@
-import { Link2, Mail, MessageCircle } from "lucide-react";
+import { Link2, Mail, MessageCircle, Phone } from "lucide-react";
+import type { Locale } from "@/data/portfolio";
 
-const quickLinks = [
+const directContact = {
+  en: {
+    href: "tel:+16698697790",
+    icon: Phone,
+    label: "Phone",
+  },
+  pt: {
+    href: "https://wa.me/5511958060039",
+    icon: MessageCircle,
+    label: "WhatsApp",
+  },
+};
+
+const getQuickLinks = (locale: Locale) => [
   {
     href: "mailto:silviocardos@hotmail.com",
     icon: Mail,
     label: "Email",
   },
-  {
-    href: "https://wa.me/5511958060039",
-    icon: MessageCircle,
-    label: "WhatsApp",
-  },
+  directContact[locale],
   {
     href: "https://www.linkedin.com/in/silviocardoso/",
     icon: Link2,
@@ -18,12 +28,12 @@ const quickLinks = [
   },
 ];
 
-export function QuickContactLinks() {
+export function QuickContactLinks({ locale }: { locale: Locale }) {
   return (
     <div className="quick-contact" aria-label="Contact links">
-      {quickLinks.map((item) => {
+      {getQuickLinks(locale).map((item) => {
         const Icon = item.icon;
-        const isExternal = !item.href.startsWith("mailto:");
+        const isExternal = item.href.startsWith("http");
 
         return (
           <a

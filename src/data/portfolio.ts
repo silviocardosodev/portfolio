@@ -102,9 +102,9 @@ export const portfolioCopy = {
     language: { en: "EN", pt: "PT", aria: "Change language" },
     navigation: [
       { href: "#hero", label: "Home" },
+      { href: "#demos", label: "Demos" },
       { href: "#summary", label: "About Me" },
       { href: "#projects", label: "Projects" },
-      { href: "#demos", label: "Demos" },
       { href: "#collabs", label: "Collabs" },
       { href: "#design-work", label: "Design Work" },
       { href: "#skills", label: "Skills" },
@@ -154,7 +154,7 @@ export const portfolioCopy = {
             "Developed and maintained large-scale e-commerce solutions for KitchenAid Brazil (Whirlpool Corporation) using React and VTEX IO.",
             "Contributed to frontend architecture standards, reusable component libraries, and engineering best practices.",
             "Participated in software quality, maintainability, and scalability initiatives.",
-            "Improved website performance by 72% through frontend optimization and CSS architecture refactoring.",
+            "Restyled the legacy KitchenAid Brazil website to align with a modern design system, refactoring the CSS architecture and removing legacy styling.",
             "Developed customized checkout and customer account experiences.",
             "Performed code reviews and collaborated with cross-functional teams.",
           ],
@@ -188,7 +188,7 @@ export const portfolioCopy = {
       items: [
         {
           institution: "Caroline University",
-          degree: "Master's Degree in Information Systems (Ongoing)",
+          degree: "Master of Computer Information Systems (Expected Apr 2027)",
           location: "California, United States",
           description:
             "Postgraduate studies focused on information systems, software engineering, digital transformation, data-driven decision making, and emerging technologies.",
@@ -266,17 +266,6 @@ export const portfolioCopy = {
         impact: "Delivered a practical SaaS foundation that centralizes core practice-management tasks in one web app.",
         stack: ["Next.js", "React", "TypeScript", "Supabase", "Vercel"],
         url: "https://flpsicoflow-v1.vercel.app/",
-      },
-      {
-        title: "Centro Veterinário Linda-a-Velha",
-        category: "Institutional website",
-        description: "Institutional website for a veterinary clinic in Portugal, focused on clear service presentation, responsive layout, local credibility and a friendly digital experience for pet owners.",
-        role: "Front-end development, responsive interface and institutional content structure",
-        challenge: "Present the clinic services with clarity, local trust and an accessible experience for pet owners across devices.",
-        solution: "Created a responsive institutional website with service-focused sections, friendly visual hierarchy and deployment-ready implementation.",
-        impact: "Gave the clinic a clearer digital presence for service discovery, credibility and contact conversion.",
-        stack: ["Next.js", "React", "TypeScript", "CSS", "GitHub", "Vercel"],
-        url: "#",
       },
       {
         title: "Villa Mu",
@@ -364,7 +353,7 @@ export const portfolioCopy = {
         { label: "Email", href: "mailto:silviocardos@hotmail.com" },
         { label: "LinkedIn", href: "https://www.linkedin.com/in/silviocardoso/" },
         { label: "GitHub", href: "https://github.com/silviocardosodev" },
-        { label: "WhatsApp", href: "https://wa.me/5511958060039" },
+        { label: "Phone", href: "tel:+16698697790" },
       ],
     },
   },
@@ -372,9 +361,9 @@ export const portfolioCopy = {
     language: { en: "EN", pt: "PT", aria: "Trocar idioma" },
     navigation: [
       { href: "#hero", label: "Início" },
+      { href: "#demos", label: "Demos" },
       { href: "#summary", label: "Sobre mim" },
       { href: "#projects", label: "Projetos" },
-      { href: "#demos", label: "Demos" },
       { href: "#collabs", label: "Colaborações" },
       { href: "#design-work", label: "Design" },
       { href: "#skills", label: "Habilidades" },
@@ -424,7 +413,7 @@ export const portfolioCopy = {
             "Desenvolvimento e manutenção de soluções de e-commerce em larga escala para KitchenAid Brasil (Whirlpool Corporation) usando React e VTEX IO.",
             "Contribuição para padrões de arquitetura front-end, bibliotecas de componentes reutilizáveis e boas práticas de engenharia.",
             "Participação em iniciativas de qualidade, manutenção e escalabilidade de software.",
-            "Melhoria de performance do site em 72% por meio de otimização front-end e refatoração da arquitetura CSS.",
+            "Reestilização do site legado da KitchenAid Brasil de acordo com um design system moderno, com refatoração da arquitetura CSS e remoção de estilos antigos.",
             "Desenvolvimento de experiências customizadas de checkout e área do cliente.",
             "Realização de code reviews e colaboração com times multidisciplinares.",
           ],
@@ -458,7 +447,7 @@ export const portfolioCopy = {
       items: [
         {
           institution: "Caroline University",
-          degree: "Mestrado em Sistemas de Informação (Em andamento)",
+          degree: "Master of Computer Information Systems (conclusão prevista: abr. 2027)",
           location: "California, Estados Unidos",
           description:
             "Estudos de pós-graduação com foco em sistemas de informação, engenharia de software, transformação digital, tomada de decisões baseada em dados e tecnologias emergentes.",
@@ -536,17 +525,6 @@ export const portfolioCopy = {
         impact: "Entrega de uma base SaaS prática que centraliza tarefas essenciais de gestão em uma única aplicação web.",
         stack: ["Next.js", "React", "TypeScript", "Supabase", "Vercel"],
         url: "https://flpsicoflow-v1.vercel.app/",
-      },
-      {
-        title: "Centro Veterinário Linda-a-Velha",
-        category: "Site institucional",
-        description: "Site institucional para uma clínica veterinária em Portugal, com foco em apresentação clara dos serviços, layout responsivo, credibilidade local e uma experiência digital amigável para tutores de pets.",
-        role: "Desenvolvimento front-end, interface responsiva e estrutura de conteúdo institucional",
-        challenge: "Apresentar os serviços da clínica com clareza, confiança local e uma experiência acessível para tutores em diferentes dispositivos.",
-        solution: "Criação de um site institucional responsivo com seções focadas em serviços, hierarquia visual amigável e implementação pronta para publicação.",
-        impact: "Fortalecimento da presença digital da clínica para descoberta de serviços, credibilidade e conversão de contatos.",
-        stack: ["Next.js", "React", "TypeScript", "CSS", "GitHub", "Vercel"],
-        url: "#",
       },
       {
         title: "Villa Mu",
